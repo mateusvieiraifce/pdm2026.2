@@ -26,5 +26,19 @@ export default function Layout(){
                 headerTitleStyle:{fontWeight:"bold"},
             }}>
             </Stack.Screen>
+             <Stack.Screen name="AddProduto" options={{
+                title:"Adicionar Produto",
+                headerStyle:{backgroundColor:"#5427F5"},
+                headerTintColor:"#fff",
+                headerTitleStyle:{fontWeight:"bold"},
+            }}>
+            </Stack.Screen>
+            <Stack.Screen name="produto/[id]/index"  options={{
+                title:"Editar Produto",
+                headerStyle:{backgroundColor:"#5427F5"},
+                headerTintColor:"#fff",
+                headerTitleStyle:{fontWeight:"bold"},
+            }}>
+            </Stack.Screen>
           </Stack>
     )}
